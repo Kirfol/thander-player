@@ -1,0 +1,12 @@
+src/bin/
+src/obj/
+.vs/
+*.user
+*.suo
+*.log
+launcher.ini
+options.ini
+bindings.ini
+/cache/
+/data/
+/logs/

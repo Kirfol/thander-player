@@ -1,0 +1,27 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ShadowBird.Player</RootNamespace>
+    <AssemblyName>thander player</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <Optimize>true</Optimize>
+    <ApplicationIcon>bird.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Xaml"/><Reference Include="System.Xml"/>
+    <Reference Include="WindowsBase"/><Reference Include="PresentationCore"/><Reference Include="PresentationFramework"/>
+    <Compile Include="Player.cs"/>
+    <Compile Include="PortableSettings.cs"/>
+    <Compile Include="GameDiscovery.cs"/>
+    <Compile Include="GraphicsProfile.cs"/>
+    <Compile Include="UiText.cs"/>
+    <Page Include="Window.xaml"><Generator>MSBuild:Compile</Generator></Page>
+    <Resource Include="bird.ico"/>
+    <Resource Include="cover.jpg"/>
+    <EmbeddedResource Include="DefaultBindings.ini"><LogicalName>DefaultBindings.ini</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
